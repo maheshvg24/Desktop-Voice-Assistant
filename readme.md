@@ -1,4 +1,4 @@
-# Python Voice Assistant
+# Desktop Voice Assistant
 
 A simple Python-based voice assistant that uses speech recognition and text-to-speech to perform basic tasks such as searching Wikipedia, opening websites, telling the current time, and launching applications.
 
