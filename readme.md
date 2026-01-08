@@ -30,3 +30,15 @@ A simple Python-based voice assistant that uses speech recognition and text-to-s
   - `datetime`
   - `webbrowser`
   - `os`
+
+---
+
+## Install Dependencies
+
+- pip install -r requirements.txt
+
+---
+
+## How to Run
+
+- python voice_assistant.py
